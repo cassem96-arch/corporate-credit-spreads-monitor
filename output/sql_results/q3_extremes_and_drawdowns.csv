@@ -1,0 +1,6 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+BAMLC0A0CM,US Investment Grade OAS,0.73,1.21,-0.48,2026-01-22
+BAMLC0A4CBBB,US BBB Corporate OAS,0.92,1.49,-0.57,2026-05-29
+BAMLH0A0HYM2,US High Yield OAS,2.59,4.61,-2.01,2026-08-28
+BAMLH0A3HYC,US CCC & Lower OAS,6.9,14.17,-3.65,2025-01-23
+DGS10,10-Year Treasury Yield,3.63,5.31,-1.07,2024-09-16

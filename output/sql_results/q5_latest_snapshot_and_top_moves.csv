@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2025-04-03,BAMLH0A0HYM2,US High Yield OAS,4.01,0.59,Up,Uptrend,High,True
+2025-04-04,BAMLH0A0HYM2,US High Yield OAS,4.45,0.44,Up,Uptrend,High,True
+2025-05-12,BAMLH0A0HYM2,US High Yield OAS,3.15,-0.38,Down,Uptrend,Medium,True
+2024-08-02,BAMLH0A0HYM2,US High Yield OAS,3.72,0.37,Up,Downtrend,High,True
+2025-08-01,BAMLH0A0HYM2,US High Yield OAS,3.13,0.27,Up,Downtrend,Medium,True
+2024-08-06,BAMLH0A0HYM2,US High Yield OAS,3.67,-0.26,Down,Uptrend,High,True
+2025-04-23,BAMLH0A0HYM2,US High Yield OAS,3.75,-0.24,Down,Uptrend,High,False
+2026-11-20,BAMLH0A0HYM2,US High Yield OAS,3.76,0.24,Up,Uptrend,High,True
+2025-10-10,BAMLH0A0HYM2,US High Yield OAS,3.18,0.23,Up,Downtrend,High,True
+2026-03-27,BAMLH0A0HYM2,US High Yield OAS,3.42,0.21,Up,Uptrend,High,True

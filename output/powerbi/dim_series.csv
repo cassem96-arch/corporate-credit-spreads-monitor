@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+BAMLH0A0HYM2,US High Yield OAS,%,diff,"Daily, percent",True,True
+BAMLC0A0CM,US Investment Grade OAS,%,diff,"Daily, percent",False,False
+BAMLC0A4CBBB,US BBB Corporate OAS,%,diff,"Daily, percent",False,False
+BAMLH0A3HYC,US CCC & Lower OAS,%,diff,"Daily, percent",False,False
+DGS10,10-Year Treasury Yield,%,diff,"Daily, percent",False,False

@@ -1,0 +1,6 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+BAMLH0A0HYM2,US High Yield OAS,%,diff,3.34,3.89,0.55,2.59,2025-01-22,4.61,2025-04-07,-2.01,2026-08-28,64,Uptrend,3.678,3.4506
+BAMLC0A0CM,US Investment Grade OAS,%,diff,1.04,1.03,-0.01,0.73,2026-01-22,1.21,2025-04-09,-0.48,2026-01-22,57,Uptrend,0.9715,0.9208
+BAMLC0A4CBBB,US BBB Corporate OAS,%,diff,1.29,1.29,0.0,0.92,2026-05-29,1.49,2025-04-09,-0.57,2026-05-29,52,Uptrend,1.217,1.1482
+BAMLH0A3HYC,US CCC & Lower OAS,%,diff,8.51,13.7,5.19,6.9,2025-01-23,14.17,2026-11-25,-3.65,2025-01-23,65,Uptrend,13.7715,13.3706
+DGS10,10-Year Treasury Yield,%,diff,3.88,4.9,1.02,3.63,2024-09-16,5.31,2026-10-05,-1.07,2024-09-16,48,Downtrend,4.9465,5.0076

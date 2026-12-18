@@ -1,0 +1,66 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "BAMLH0A0HYM2",
+      "name": "US High Yield OAS",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2023-12-18",
+      "last_observation": "2026-12-16",
+      "rows": 794,
+      "sha256": "8fe7869a014022e90efde6421d3564ca1c55722aef37bba59c3ef074dc601da9"
+    },
+    {
+      "series_id": "BAMLC0A0CM",
+      "name": "US Investment Grade OAS",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2023-12-18",
+      "last_observation": "2026-12-16",
+      "rows": 794,
+      "sha256": "e142e31390de7a83633515e6a48ce3433a412ae9ee9ced8dd4b045f77ea14c76"
+    },
+    {
+      "series_id": "BAMLC0A4CBBB",
+      "name": "US BBB Corporate OAS",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A4CBBB",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2023-12-18",
+      "last_observation": "2026-12-16",
+      "rows": 794,
+      "sha256": "390e4e74aa3bbc50bcad20343c842b41b5fd4c4f3202459d0d82116fec610522"
+    },
+    {
+      "series_id": "BAMLH0A3HYC",
+      "name": "US CCC & Lower OAS",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "2023-12-18",
+      "last_observation": "2026-12-16",
+      "rows": 794,
+      "sha256": "a9b9677d59f03b66c026398333dffca5a8e71111c246d2232d89040fbae61d3c"
+    },
+    {
+      "series_id": "DGS10",
+      "name": "10-Year Treasury Yield",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "pulled_at_ct": "2026-12-18 04:45 CT",
+      "first_observation": "1962-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 16947,
+      "sha256": "2b686c4acc9a4f69a78eb50ee516441a24a680bdb8ff541a8a5741804c8ff323"
+    }
+  ]
+}
